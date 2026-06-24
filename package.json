@@ -1,0 +1,54 @@
+{
+  "name": "auntie-work-hours-mini",
+  "version": "1.0.3",
+  "private": true,
+  "description": "阿姨工时计算器",
+  "templateInfo": {
+    "name": "default",
+    "typescript": true,
+    "css": "sass"
+  },
+  "scripts": {
+    "build:weapp": "taro build --type weapp",
+    "dev:weapp": "npm run build:weapp -- --watch",
+    "build:swan": "taro build --type swan",
+    "dev:swan": "npm run build:swan -- --watch",
+    "build:alipay": "taro build --type alipay",
+    "dev:alipay": "npm run build:alipay -- --watch",
+    "build:tt": "taro build --type tt",
+    "dev:tt": "npm run build:tt -- --watch",
+    "build:h5": "taro build --type h5",
+    "dev:h5": "npm run build:h5 -- --watch",
+    "upload": "node --dns-result-order=ipv4first scripts/upload.js"
+  },
+  "browserslist": [
+    "last 3 versions",
+    "Android >= 4.1",
+    "ios >= 8"
+  ],
+  "author": "",
+  "dependencies": {
+    "@tarojs/binding-darwin-x64": "^3.6.40",
+    "@tarojs/components": "3.6.40",
+    "@tarojs/helper": "3.6.40",
+    "@tarojs/plugin-framework-react": "3.6.40",
+    "@tarojs/plugin-platform-weapp": "3.6.40",
+    "@tarojs/react": "^3.6.40",
+    "@tarojs/runtime": "3.6.40",
+    "@tarojs/shared": "3.6.40",
+    "@tarojs/taro": "3.6.40",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
+  },
+  "devDependencies": {
+    "@babel/runtime": "^7.7.7",
+    "@tarojs/cli": "3.6.40",
+    "@tarojs/webpack5-runner": "3.6.40",
+    "@types/react": "^18.0.0",
+    "babel-preset-taro": "3.6.40",
+    "miniprogram-ci": "^2.1.31",
+    "sass": "^1.69.5",
+    "typescript": "^5.1.0",
+    "webpack": "5.78.0"
+  }
+}

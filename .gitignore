@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+
+# Taro
+.swc/
+
+# WeChat cache
+c0c10330e4c0b03a62b1985d3b787d15/
+
+# Logs
+*.log
